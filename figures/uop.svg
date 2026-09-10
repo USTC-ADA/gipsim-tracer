@@ -1,0 +1,134 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="873" height="231" viewBox="0 0 873 231">
+<style>
+  :root { color-scheme: light dark; }
+  text { font-family: 'Times New Roman', Times, serif; fill: #14191f; }
+  .sub { fill: #576270; }
+  .rsv-txt { fill: #3b4450; }
+  .ln { stroke: #46505c; stroke-opacity: 0.78; fill: none; }
+  .grid { stroke: #8c98a6; stroke-opacity: 0.68; fill: none; }
+  .hatch { stroke: #838f9c; stroke-opacity: 0.52; }
+  .conn { stroke: #626e7c; fill: none; }
+  .head { fill: #626e7c; }
+  .addr { fill: #8abef0; fill-opacity: 0.56; }
+  .idx { fill: #88cfa6; fill-opacity: 0.56; }
+  .page { fill: #b2a6ea; fill-opacity: 0.56; }
+  .var { fill: #7dc9d4; fill-opacity: 0.56; }
+  .meta { fill: #eab978; fill-opacity: 0.56; }
+  .count { fill: #e2cd76; fill-opacity: 0.56; }
+  .flag { fill: #e89ba3; fill-opacity: 0.56; }
+  .rsv { fill: #ced6df; fill-opacity: 0.56; }
+  @media (prefers-color-scheme: dark) {
+    text { fill: #f0f4f8; }
+    .sub { fill: #9eaab8; }
+    .rsv-txt { fill: #bcc6d2; }
+    .ln { stroke: #b4bfcd; stroke-opacity: 0.70; }
+    .grid { stroke: #6b7785; stroke-opacity: 0.68; fill: none; }
+    .hatch { stroke: #85919f; stroke-opacity: 0.45; }
+    .conn { stroke: #9eaab8; }
+    .head { fill: #9eaab8; }
+    .addr { fill: #2b6099; fill-opacity: 0.64; }
+    .idx { fill: #256e4d; fill-opacity: 0.64; }
+    .page { fill: #564894; fill-opacity: 0.64; }
+    .var { fill: #1e6a78; fill-opacity: 0.64; }
+    .meta { fill: #915d2c; fill-opacity: 0.64; }
+    .count { fill: #856d26; fill-opacity: 0.64; }
+    .flag { fill: #913e4b; fill-opacity: 0.64; }
+    .rsv { fill: #394049; fill-opacity: 0.64; }
+  }
+</style>
+<defs>
+  <pattern id="hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <line class="hatch" x1="0" y1="0" x2="0" y2="6" stroke-width="1.3"/>
+  </pattern>
+</defs>
+<path class="grid" d="M58,19V22 M58,46V53 M58,77V84 M58,108V115 M58,139V146 M58,170V177 M58,201V204 M98,19V22 M98,46V53 M98,77V84 M98,108V115 M98,139V146 M98,170V177 M98,201V204 M138,19V22 M138,46V53 M138,77V84 M138,108V115 M138,139V146 M138,170V177 M138,201V204 M178,19V22 M178,46V53 M178,77V84 M178,108V115 M178,139V146 M178,170V177 M178,201V204 M218,19V22 M218,46V53 M218,77V84 M218,108V115 M218,139V146 M218,170V177 M218,201V204 M258,19V22 M258,46V53 M258,77V84 M258,108V115 M258,139V146 M258,170V177 M258,201V204 M298,19V22 M298,46V53 M298,77V84 M298,108V115 M298,139V146 M298,170V177 M298,201V204 M338,19V22 M338,46V53 M338,77V84 M338,108V115 M338,139V146 M338,170V177 M338,201V204 M378,19V22 M378,46V53 M378,77V84 M378,108V115 M378,139V146 M378,170V177 M378,201V204 M418,19V22 M418,46V53 M418,77V84 M418,108V115 M418,139V146 M418,170V177 M418,201V204 M458,19V22 M458,46V53 M458,77V84 M458,108V115 M458,139V146 M458,170V177 M458,201V204 M498,19V22 M498,46V53 M498,77V84 M498,108V115 M498,139V146 M498,170V177 M498,201V204 M538,19V22 M538,46V53 M538,77V84 M538,108V115 M538,139V146 M538,170V177 M538,201V204 M578,19V22 M578,46V53 M578,77V84 M578,108V115 M578,139V146 M578,170V177 M578,201V204 M618,19V22 M618,46V53 M618,77V84 M618,108V115 M618,139V146 M618,170V177 M618,201V204 M658,19V22 M658,46V53 M658,77V84 M658,108V115 M658,139V146 M658,170V177 M658,201V204 M698,19V22 M698,46V53 M698,77V84 M698,108V115 M698,139V146 M698,170V177 M698,201V204" stroke-width="1"/>
+<text class="sub" x="50" y="17" font-size="11" text-anchor="end">bit</text>
+<text class="sub" x="78" y="17" font-size="11" text-anchor="middle">0</text>
+<text class="sub" x="118" y="17" font-size="11" text-anchor="middle">1</text>
+<text class="sub" x="158" y="17" font-size="11" text-anchor="middle">2</text>
+<text class="sub" x="198" y="17" font-size="11" text-anchor="middle">3</text>
+<text class="sub" x="238" y="17" font-size="11" text-anchor="middle">4</text>
+<text class="sub" x="278" y="17" font-size="11" text-anchor="middle">5</text>
+<text class="sub" x="318" y="17" font-size="11" text-anchor="middle">6</text>
+<text class="sub" x="358" y="17" font-size="11" text-anchor="middle">7</text>
+<text class="sub" x="398" y="17" font-size="11" text-anchor="middle">8</text>
+<text class="sub" x="438" y="17" font-size="11" text-anchor="middle">9</text>
+<text class="sub" x="478" y="17" font-size="11" text-anchor="middle">10</text>
+<text class="sub" x="518" y="17" font-size="11" text-anchor="middle">11</text>
+<text class="sub" x="558" y="17" font-size="11" text-anchor="middle">12</text>
+<text class="sub" x="598" y="17" font-size="11" text-anchor="middle">13</text>
+<text class="sub" x="638" y="17" font-size="11" text-anchor="middle">14</text>
+<text class="sub" x="678" y="17" font-size="11" text-anchor="middle">15</text>
+<rect class="meta" x="58" y="22" width="320" height="24"/>
+<rect class="ln" x="58" y="22" width="320" height="24" stroke-width="1"/>
+<text x="218" y="38.55" font-size="13" text-anchor="middle">Op Class</text>
+<rect class="meta" x="378" y="22" width="80" height="24"/>
+<rect class="ln" x="378" y="22" width="80" height="24" stroke-width="1"/>
+<text x="418" y="38.55" font-size="13" text-anchor="middle">Type</text>
+<rect class="meta" x="458" y="22" width="240" height="24"/>
+<rect class="ln" x="458" y="22" width="240" height="24" stroke-width="1"/>
+<text x="578" y="38.55" font-size="13" text-anchor="middle">Cache Operation</text>
+<text class="sub" x="50" y="38" font-size="11.5" text-anchor="end">Byte 0</text>
+<rect class="flag" x="58" y="53" width="40" height="24"/>
+<rect class="ln" x="58" y="53" width="40" height="24" stroke-width="1"/>
+<text x="78" y="69.55" font-size="13" text-anchor="middle">IF</text>
+<rect class="flag" x="98" y="53" width="40" height="24"/>
+<rect class="ln" x="98" y="53" width="40" height="24" stroke-width="1"/>
+<text x="118" y="69.55" font-size="13" text-anchor="middle">SB</text>
+<rect class="flag" x="138" y="53" width="40" height="24"/>
+<rect class="ln" x="138" y="53" width="40" height="24" stroke-width="1"/>
+<text x="158" y="69.55" font-size="13" text-anchor="middle">SA</text>
+<rect class="flag" x="178" y="53" width="40" height="24"/>
+<rect class="ln" x="178" y="53" width="40" height="24" stroke-width="1"/>
+<text x="198" y="69.55" font-size="13" text-anchor="middle">RB</text>
+<rect class="flag" x="218" y="53" width="40" height="24"/>
+<rect class="ln" x="218" y="53" width="40" height="24" stroke-width="1"/>
+<text x="238" y="69.55" font-size="13" text-anchor="middle">WB</text>
+<rect class="flag" x="258" y="53" width="40" height="24"/>
+<rect class="ln" x="258" y="53" width="40" height="24" stroke-width="1"/>
+<text x="278" y="69.55" font-size="13" text-anchor="middle">NS</text>
+<rect class="flag" x="298" y="53" width="40" height="24"/>
+<rect class="ln" x="298" y="53" width="40" height="24" stroke-width="1"/>
+<text x="318" y="69.55" font-size="13" text-anchor="middle">SQ</text>
+<rect class="rsv" x="338" y="53" width="40" height="24"/>
+<rect x="338" y="53" width="40" height="24" fill="url(#hatch)"/>
+<rect class="ln" x="338" y="53" width="40" height="24" stroke-width="1"/>
+<text class="rsv-txt" x="358" y="69.55" font-size="13" text-anchor="middle">Rsvd</text>
+<rect class="idx" x="378" y="53" width="320" height="24"/>
+<rect class="ln" x="378" y="53" width="320" height="24" stroke-width="1"/>
+<text x="538" y="69.55" font-size="13" text-anchor="middle">Source End Offset</text>
+<text class="sub" x="50" y="69" font-size="11.5" text-anchor="end">Byte 2</text>
+<rect class="idx" x="58" y="84" width="320" height="24"/>
+<rect class="ln" x="58" y="84" width="320" height="24" stroke-width="1"/>
+<text x="218" y="100.55" font-size="13" text-anchor="middle">Destination End Offset</text>
+<rect class="idx" x="378" y="84" width="320" height="24"/>
+<rect class="ln" x="378" y="84" width="320" height="24" stroke-width="1"/>
+<text x="538" y="100.55" font-size="13" text-anchor="middle">Successor End Offset</text>
+<text class="sub" x="50" y="100" font-size="11.5" text-anchor="end">Byte 4</text>
+<rect class="addr" x="58" y="115" width="320" height="24"/>
+<rect class="ln" x="58" y="115" width="320" height="24" stroke-width="1" stroke-dasharray="4,3"/>
+<text x="218" y="131.55" font-size="13" text-anchor="middle">Source Reg 0</text>
+<rect class="addr" x="378" y="115" width="320" height="24"/>
+<rect class="ln" x="378" y="115" width="320" height="24" stroke-width="1" stroke-dasharray="4,3"/>
+<text x="538" y="131.55" font-size="13" text-anchor="middle">Source Reg …</text>
+<text class="sub" x="50" y="131" font-size="11.5" text-anchor="end">Byte 6</text>
+<line class="conn" x1="698" y1="139" x2="708" y2="139"/>
+<text class="sub" x="712" y="143" font-size="12">Source End Offset</text>
+<rect class="page" x="58" y="146" width="320" height="24"/>
+<rect class="ln" x="58" y="146" width="320" height="24" stroke-width="1" stroke-dasharray="4,3"/>
+<text x="218" y="162.55" font-size="13" text-anchor="middle">Dest Reg 0</text>
+<rect class="page" x="378" y="146" width="320" height="24"/>
+<rect class="ln" x="378" y="146" width="320" height="24" stroke-width="1" stroke-dasharray="4,3"/>
+<text x="538" y="162.55" font-size="13" text-anchor="middle">Dest Reg …</text>
+<line class="conn" x1="698" y1="170" x2="708" y2="170"/>
+<text class="sub" x="712" y="174" font-size="12">Destination End Offset</text>
+<rect class="var" x="58" y="177" width="320" height="24"/>
+<rect class="ln" x="58" y="177" width="320" height="24" stroke-width="1" stroke-dasharray="4,3"/>
+<text x="218" y="193.55" font-size="13" text-anchor="middle">Successor 0</text>
+<rect class="var" x="378" y="177" width="320" height="24"/>
+<rect class="ln" x="378" y="177" width="320" height="24" stroke-width="1" stroke-dasharray="4,3"/>
+<text x="538" y="193.55" font-size="13" text-anchor="middle">Successor …</text>
+<line class="conn" x1="698" y1="201" x2="708" y2="201"/>
+<text class="sub" x="712" y="205" font-size="12">Successor End Offset</text>
+<text class="sub" x="58" y="223" font-size="13">6-byte fixed header followed by variable-length arrays of 1-byte entries</text>
+</svg>
