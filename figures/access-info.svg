@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="714" height="169" viewBox="0 0 714 169">
+<style>
+  :root { color-scheme: light dark; }
+  text { font-family: 'Times New Roman', Times, serif; fill: #14191f; }
+  .sub { fill: #576270; }
+  .rsv-txt { fill: #3b4450; }
+  .ln { stroke: #46505c; stroke-opacity: 0.78; fill: none; }
+  .grid { stroke: #8c98a6; stroke-opacity: 0.68; fill: none; }
+  .hatch { stroke: #838f9c; stroke-opacity: 0.52; }
+  .conn { stroke: #626e7c; fill: none; }
+  .head { fill: #626e7c; }
+  .addr { fill: #8abef0; fill-opacity: 0.56; }
+  .idx { fill: #88cfa6; fill-opacity: 0.56; }
+  .page { fill: #b2a6ea; fill-opacity: 0.56; }
+  .var { fill: #7dc9d4; fill-opacity: 0.56; }
+  .meta { fill: #eab978; fill-opacity: 0.56; }
+  .count { fill: #e2cd76; fill-opacity: 0.56; }
+  .flag { fill: #e89ba3; fill-opacity: 0.56; }
+  .rsv { fill: #ced6df; fill-opacity: 0.56; }
+  @media (prefers-color-scheme: dark) {
+    text { fill: #f0f4f8; }
+    .sub { fill: #9eaab8; }
+    .rsv-txt { fill: #bcc6d2; }
+    .ln { stroke: #b4bfcd; stroke-opacity: 0.70; }
+    .grid { stroke: #6b7785; stroke-opacity: 0.68; fill: none; }
+    .hatch { stroke: #85919f; stroke-opacity: 0.45; }
+    .conn { stroke: #9eaab8; }
+    .head { fill: #9eaab8; }
+    .addr { fill: #2b6099; fill-opacity: 0.64; }
+    .idx { fill: #256e4d; fill-opacity: 0.64; }
+    .page { fill: #564894; fill-opacity: 0.64; }
+    .var { fill: #1e6a78; fill-opacity: 0.64; }
+    .meta { fill: #915d2c; fill-opacity: 0.64; }
+    .count { fill: #856d26; fill-opacity: 0.64; }
+    .flag { fill: #913e4b; fill-opacity: 0.64; }
+    .rsv { fill: #394049; fill-opacity: 0.64; }
+  }
+</style>
+<defs>
+  <pattern id="hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <line class="hatch" x1="0" y1="0" x2="0" y2="6" stroke-width="1.3"/>
+  </pattern>
+</defs>
+<path class="grid" d="M58,19V22 M58,46V53 M58,77V84 M58,108V115 M58,139V142 M78,19V22 M78,46V53 M78,77V84 M78,108V115 M78,139V142 M98,19V22 M98,46V53 M98,77V84 M98,108V115 M98,139V142 M118,19V22 M118,46V53 M118,77V84 M118,108V115 M118,139V142 M138,19V22 M138,46V53 M138,77V84 M138,108V115 M138,139V142 M158,19V22 M158,46V53 M158,77V84 M158,108V115 M158,139V142 M178,19V22 M178,46V53 M178,77V84 M178,108V115 M178,139V142 M198,19V22 M198,46V53 M198,77V84 M198,108V115 M198,139V142 M218,19V22 M218,46V53 M218,77V84 M218,108V115 M218,139V142 M238,19V22 M238,46V53 M238,77V84 M238,108V115 M238,139V142 M258,19V22 M258,46V53 M258,77V84 M258,108V115 M258,139V142 M278,19V22 M278,46V53 M278,77V84 M278,108V115 M278,139V142 M298,19V22 M298,46V53 M298,77V84 M298,108V115 M298,139V142 M318,19V22 M318,46V53 M318,77V84 M318,108V115 M318,139V142 M338,19V22 M338,46V53 M338,77V84 M338,108V115 M338,139V142 M358,19V22 M358,46V53 M358,77V84 M358,108V115 M358,139V142 M378,19V22 M378,46V53 M378,77V84 M378,108V115 M378,139V142 M398,19V22 M398,46V53 M398,77V84 M398,108V115 M398,139V142 M418,19V22 M418,46V53 M418,77V84 M418,108V115 M418,139V142 M438,19V22 M438,46V53 M438,77V84 M438,108V115 M438,139V142 M458,19V22 M458,46V53 M458,77V84 M458,108V115 M458,139V142 M478,19V22 M478,46V53 M478,77V84 M478,108V115 M478,139V142 M498,19V22 M498,46V53 M498,77V84 M498,108V115 M498,139V142 M518,19V22 M518,46V53 M518,77V84 M518,108V115 M518,139V142 M538,19V22 M538,46V53 M538,77V84 M538,108V115 M538,139V142 M558,19V22 M558,46V53 M558,77V84 M558,108V115 M558,139V142 M578,19V22 M578,46V53 M578,77V84 M578,108V115 M578,139V142 M598,19V22 M598,46V53 M598,77V84 M598,108V115 M598,139V142 M618,19V22 M618,46V53 M618,77V84 M618,108V115 M618,139V142 M638,19V22 M638,46V53 M638,77V84 M638,108V115 M638,139V142 M658,19V22 M658,46V53 M658,77V84 M658,108V115 M658,139V142 M678,19V22 M678,46V53 M678,77V84 M678,108V115 M678,139V142 M698,19V22 M698,46V53 M698,77V84 M698,108V115 M698,139V142" stroke-width="1"/>
+<text class="sub" x="50" y="17" font-size="11" text-anchor="end">bit</text>
+<text class="sub" x="68" y="17" font-size="11" text-anchor="middle">0</text>
+<text class="sub" x="88" y="17" font-size="11" text-anchor="middle">1</text>
+<text class="sub" x="108" y="17" font-size="11" text-anchor="middle">2</text>
+<text class="sub" x="128" y="17" font-size="11" text-anchor="middle">3</text>
+<text class="sub" x="148" y="17" font-size="11" text-anchor="middle">4</text>
+<text class="sub" x="168" y="17" font-size="11" text-anchor="middle">5</text>
+<text class="sub" x="188" y="17" font-size="11" text-anchor="middle">6</text>
+<text class="sub" x="208" y="17" font-size="11" text-anchor="middle">7</text>
+<text class="sub" x="228" y="17" font-size="11" text-anchor="middle">8</text>
+<text class="sub" x="248" y="17" font-size="11" text-anchor="middle">9</text>
+<text class="sub" x="268" y="17" font-size="11" text-anchor="middle">10</text>
+<text class="sub" x="288" y="17" font-size="11" text-anchor="middle">11</text>
+<text class="sub" x="308" y="17" font-size="11" text-anchor="middle">12</text>
+<text class="sub" x="328" y="17" font-size="11" text-anchor="middle">13</text>
+<text class="sub" x="348" y="17" font-size="11" text-anchor="middle">14</text>
+<text class="sub" x="368" y="17" font-size="11" text-anchor="middle">15</text>
+<text class="sub" x="388" y="17" font-size="11" text-anchor="middle">16</text>
+<text class="sub" x="408" y="17" font-size="11" text-anchor="middle">17</text>
+<text class="sub" x="428" y="17" font-size="11" text-anchor="middle">18</text>
+<text class="sub" x="448" y="17" font-size="11" text-anchor="middle">19</text>
+<text class="sub" x="468" y="17" font-size="11" text-anchor="middle">20</text>
+<text class="sub" x="488" y="17" font-size="11" text-anchor="middle">21</text>
+<text class="sub" x="508" y="17" font-size="11" text-anchor="middle">22</text>
+<text class="sub" x="528" y="17" font-size="11" text-anchor="middle">23</text>
+<text class="sub" x="548" y="17" font-size="11" text-anchor="middle">24</text>
+<text class="sub" x="568" y="17" font-size="11" text-anchor="middle">25</text>
+<text class="sub" x="588" y="17" font-size="11" text-anchor="middle">26</text>
+<text class="sub" x="608" y="17" font-size="11" text-anchor="middle">27</text>
+<text class="sub" x="628" y="17" font-size="11" text-anchor="middle">28</text>
+<text class="sub" x="648" y="17" font-size="11" text-anchor="middle">29</text>
+<text class="sub" x="668" y="17" font-size="11" text-anchor="middle">30</text>
+<text class="sub" x="688" y="17" font-size="11" text-anchor="middle">31</text>
+<rect class="addr" x="58" y="22" width="640" height="24"/>
+<rect class="ln" x="58" y="22" width="640" height="24" stroke-width="1"/>
+<text x="378" y="38.55" font-size="13" text-anchor="middle">Physical Address</text>
+<text class="sub" x="50" y="38" font-size="11.5" text-anchor="end">Byte 0</text>
+<rect class="addr" x="58" y="53" width="640" height="24"/>
+<rect class="ln" x="58" y="53" width="640" height="24" stroke-width="1"/>
+<text x="378" y="69.55" font-size="13" text-anchor="middle">Physical Address</text>
+<text class="sub" x="50" y="69" font-size="11.5" text-anchor="end">Byte 4</text>
+<rect class="meta" x="58" y="84" width="120" height="24"/>
+<rect class="ln" x="58" y="84" width="120" height="24" stroke-width="1"/>
+<text x="118" y="100.55" font-size="13" text-anchor="middle">Page Shift</text>
+<rect class="flag" x="178" y="84" width="20" height="24"/>
+<rect class="ln" x="178" y="84" width="20" height="24" stroke-width="1"/>
+<text x="188" y="100.55" font-size="13" text-anchor="middle">G</text>
+<rect class="meta" x="198" y="84" width="100" height="24"/>
+<rect class="ln" x="198" y="84" width="100" height="24" stroke-width="1"/>
+<text x="248" y="100.55" font-size="13" text-anchor="middle">Access Width</text>
+<rect class="page" x="298" y="84" width="400" height="24"/>
+<rect class="ln" x="298" y="84" width="400" height="24" stroke-width="1"/>
+<text x="498" y="100.55" font-size="13" text-anchor="middle">Virtual Page Base</text>
+<text class="sub" x="50" y="100" font-size="11.5" text-anchor="end">Byte 8</text>
+<rect class="page" x="58" y="115" width="640" height="24"/>
+<rect class="ln" x="58" y="115" width="640" height="24" stroke-width="1"/>
+<text x="378" y="131.55" font-size="13" text-anchor="middle">Virtual Page Base</text>
+<text class="sub" x="50" y="131" font-size="11.5" text-anchor="end">Byte 12</text>
+<text class="sub" x="58" y="161" font-size="13">Element size: 16 bytes</text>
+</svg>
